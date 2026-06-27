@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+conda-env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Data and generated artifacts
+data/
+datasets/
+model/
+models/
+checkpoints/
+pretrained_ckpt/*.pth
+pretrained_ckpt/*.pt
+code/pretrained_ckpt/*.pth
+code/pretrained_ckpt/*.pt
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Experiment outputs
+predictions/
+outputs/
+results/
+logs/
+runs/
+wandb/
+events.out.tfevents.*
+*.log
